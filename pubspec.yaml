@@ -1,0 +1,53 @@
+name: trion_customer
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # iOS-style icons
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.1.0
+  firebase_core: any
+  cloud_firestore: any
+  firebase_auth: any
+  firebase_storage: any
+  sqflite: any
+  path: any
+  get: any
+  path_provider: any
+  carousel_slider: any
+  smooth_page_indicator: any
+  webview_flutter: any
+  qr_flutter: any
+  share_plus: any
+  url_launcher: any
+  flutter_launcher_icons: any
+  http: any
+  dio: any
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: any
+  flutter_lints: ^5.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/image/splash.png"
+  adaptive_icon_background: "#ffffff"
+#  adaptive_icon_foreground: "assets/image/splash.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/image/

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "637216558287",
+    "project_id": "unbaiq-trion-customer-app",
+    "storage_bucket": "unbaiq-trion-customer-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:637216558287:android:5684a47bce96f5e62ebbba",
+        "android_client_info": {
+          "package_name": "com.example.trion_customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAp-mG8I-eUPENHE_n3H1lmTa3k-trktmo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
